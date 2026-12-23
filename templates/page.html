@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>$[frontmatter.title]</title>
+<meta name="description" content="$[frontmatter.description]">
+<link rel="canonical" href="$[frontmatter.canonical]">
+$[frontmatter.head]
+<link rel="icon" href="/aclicon.ico" sizes="any">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.11.0/css/all.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="/css/acl.css">
+<link rel="stylesheet" href="/css/academicons.min.css">
+<link rel="stylesheet" href="/assets/acl-extra.css">
+</head>
+<body>
+<a class="visually-hidden-focusable p-2 bg-light" href="#main">Skip to content</a>
+<nav class="navbar navbar-expand-md navbar-light bg-light bg-gradient border-bottom shadow-sm py-0 mb-3 mb-md-4 mb-xl-5">
+<div id="navbar-container" class="container-xl col-xl-11 mx-auto">
+<a class="navbar-brand" href="/"><img src="/images/acl-logo.svg" width="56" alt="ACL Logo"><span class="d-inline ps-2">ACL Anthology</span></a>
+<div class="navbar-collapse d-flex flex-wrap align-items-center py-2">
+<ul class="navbar-nav flex-grow-1 pe-md-2">
+<li class="nav-item"><a class="nav-link" href="/info/credits/">About</a></li>
+<li class="nav-item"><a class="nav-link" href="/people/">Author directory</a></li>
+<li class="nav-item"><a class="nav-link" href="/volumes/">Volumes</a></li>
+<li class="nav-item"><a class="nav-link" href="/venues/">Venues</a></li>
+<li class="nav-item"><a class="nav-link" href="/events/">Events</a></li>
+<li class="nav-item"><a class="nav-link" href="/faq/">FAQ</a></li>
+<li class="nav-item"><a class="nav-link" href="https://github.com/acl-org/acl-anthology/">GitHub</a></li>
+</ul>
+<form class="d-flex" action="/search/" method="get" role="search"><input class="form-control me-2" name="q" type="search" placeholder="Search..." aria-label="Search papers, authors, or venues"></form>
+</div>
+</div>
+</nav>
+<div id="main" tabindex="-1">@content</div>
+<footer class="border-top mt-5 py-4 text-muted"><div class="container-xl">
+<p class="mb-1">ACL Anthology · static catalogue generated with Nift v4.20.0 from pinned upstream metadata.</p>
+<p class="mb-1">Source data: <a href="https://github.com/acl-org/acl-anthology/">acl-org/acl-anthology</a> (Apache-2.0). Papers retain their publication licences; PDFs and attachments remain hosted upstream at <a href="https://aclanthology.org/">aclanthology.org</a>.</p>
+<p class="mb-0"><a href="/info/development/">Development</a> · <a href="/search/">Search</a> · <a href="/people/">People</a> · <a href="/faq/">FAQ</a></p>
+</div></footer>
+</body>
+</html>

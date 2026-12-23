@@ -1,0 +1,14 @@
+.acl-paper-title{font-size:1.8rem;font-weight:650;line-height:1.25;margin-bottom:.6rem}
+.acl-paper-authors{font-size:1.1rem;margin-bottom:.4rem}
+.acl-paper-links .btn{margin:.2rem}
+.acl-cite{white-space:pre-wrap;background:#f8f9fa;border:1px solid #dee2e6;padding:.8rem;border-radius:.35rem;max-height:20rem;overflow:auto}
+.acl-paper-list li,.acl-volume-list li,.acl-venue-list li{margin:.25rem 0}
+#main .katex{font-size:1.05em}
+
+.btn-outline-secondary{color:#495057!important;border-color:#6c757d!important;background-color:#fff!important}
+.btn-outline-secondary:hover,.btn-outline-secondary:focus{color:#fff!important;background-color:#6c757d!important;border-color:#6c757d!important}
+#main a{text-decoration:underline;text-underline-offset:2px}
+#main a.btn{text-decoration:none}
+.text-muted{color:#495057!important}
+pre.acl-cite:focus{outline:2px solid #0d6efd;outline-offset:2px}
+footer a{text-decoration:underline;text-underline-offset:2px;color:#0b5b72!important}
