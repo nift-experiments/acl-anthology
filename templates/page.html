@@ -1,12 +1,12 @@
-<!doctype html>
+$[p := "generated/data/" + page.name + ".json"]$[d := inject(p)]<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<title>$[frontmatter.title]</title>
-<meta name="description" content="$[frontmatter.description]">
-<link rel="canonical" href="$[frontmatter.canonical]">
-$[frontmatter.head]
+<title>$[d.t]</title>
+<meta name="description" content="$[d.d]">
+<link rel="canonical" href="$[d.c]">
+$[d.h]
 <link rel="icon" href="/aclicon.ico" sizes="any">
 <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.11.0/css/all.css" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="/css/acl.css">
@@ -32,11 +32,11 @@ $[frontmatter.head]
 </div>
 </div>
 </nav>
-<div id="main" tabindex="-1">@content</div>
+<div id="main" tabindex="-1">$[d.b]</div>
 <footer class="border-top mt-5 py-4 text-muted"><div class="container-xl">
 <p class="mb-1">ACL Anthology · static catalogue generated with Nift v4.20.0 from pinned upstream metadata.</p>
 <p class="mb-1">Source data: <a href="https://github.com/acl-org/acl-anthology/">acl-org/acl-anthology</a> (Apache-2.0). Papers retain their publication licences; PDFs and attachments remain hosted upstream at <a href="https://aclanthology.org/">aclanthology.org</a>.</p>
 <p class="mb-0"><a href="/info/development/">Development</a> · <a href="/search/">Search</a> · <a href="/people/">People</a> · <a href="/faq/">FAQ</a></p>
-</div></footer>
+</div></footer>@content
 </body>
 </html>
